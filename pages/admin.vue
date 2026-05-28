@@ -14,7 +14,7 @@
 </template>
 
 <script setup>
-// IMPORTANTE: El objeto 'form' debe incluir TODAS las llaves que usas en el formulario
+
 const form = ref({
     nombre: '',
     fecha: '',
@@ -32,7 +32,7 @@ async function crearEvento() {
             body: form.value
         });
         alert('¡Evento creado exitosamente!');
-        // Opcional: limpiar formulario tras éxito
+
         form.value = { nombre: '', fecha: '', hora: '', lugar: '', imagen: '', valor: 0 };
     } catch (error) {
         console.error("Error al guardar:", error);

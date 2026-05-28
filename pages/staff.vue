@@ -72,7 +72,7 @@ import { ref, onMounted } from 'vue'
 
 const inscripciones = ref([])
 
-// Trae todas las inscripciones desde la API (REQ04)
+// Trae todas las inscripciones desde la API
 const cargarInscripciones = async () => {
     try {
         inscripciones.value = await $fetch('/api/inscripciones')
@@ -81,7 +81,7 @@ const cargarInscripciones = async () => {
     }
 }
 
-// Borra la inscripción seleccionada por ID (REQ05)
+// Borra la inscripción seleccionada por ID
 const eliminarInscripcion = async (id) => {
     if (!confirm('¿Estás seguro de que deseas eliminar esta inscripción?')) return
 
